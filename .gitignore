@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+
+# Test output
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Visual Studio / VS Code local state
+.vs/
+.vscode/
+*.user
+*.suo
+*.rsuser
+
+# NuGet
+packages/
+*.nupkg
+
+# Generated archives
+FastSocietiesManagement_Submission.zip
+
+# OS files
+Thumbs.db
+.DS_Store
